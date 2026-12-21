@@ -1,5 +1,7 @@
 import React from 'react'
 
+const RESUME_FILE_ID = '1rrUspWitXH5UtVL1wANA55RBqHlG2Yvt'
+
 const ResumeViewer = ({isShow, setShowResume}) => {
 
     const handleOnClick = () => {
@@ -22,7 +24,7 @@ const ResumeViewer = ({isShow, setShowResume}) => {
     <section className="fixed inset-0 flex items-center justify-center w-full h-full bg-black/80 z-50" onClick={handleOnClick}>
       <div className='fixed m-4 top-0 flex flex-row w-full justify-end px-10 md:px-60 md:top-4 gap-4'>
         <a
-          href="https://drive.google.com/uc?id=19s_631YyWKg00XzVxU1ed73bjzC0QBaM&export=download"
+          href={`https://drive.google.com/uc?id=${RESUME_FILE_ID}&export=download`}
           download
           className= "text-white"
         >
@@ -35,7 +37,7 @@ const ResumeViewer = ({isShow, setShowResume}) => {
       </div>
       
       <iframe
-              src="https://drive.google.com/file/d/19s_631YyWKg00XzVxU1ed73bjzC0QBaM/preview"
+              src={`https://drive.google.com/file/d/${RESUME_FILE_ID}/preview`}
               title="Resume"
               className="border-0 rounded-lg w-full md:w-1/2 md:h-full h-[80%] py-4"
       />
